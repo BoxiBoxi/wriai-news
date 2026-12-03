@@ -1,0 +1,59 @@
+<!-- wp:template-part {"slug":"header","tagName":"div","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"},"className":"wns-archive"} -->
+<main class="wp-block-group wns-archive" style="padding-top:var(--wp--preset--spacing--30);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:group {"align":"wide","className":"wns-grid-main","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide wns-grid-main"><!-- wp:group {"className":"wns-col-main","layout":{"type":"default"}} -->
+<div class="wp-block-group wns-col-main"><!-- wp:group {"className":"wns-archive-head","layout":{"type":"default"}} -->
+<div class="wp-block-group wns-archive-head"><!-- wp:query-title {"type":"archive","showPrefix":false,"level":1} /-->
+
+<!-- wp:term-description /--></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"queryId":11,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"className":"wns-loop"} -->
+<div class="wp-block-query wns-loop"><!-- wp:post-template -->
+<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"3/2"} /-->
+
+<!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:post-title {"level":3,"isLink":true,"className":"wns-title t-lg"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":28,"moreText":"","className":"wns-sapo"} /-->
+
+<!-- wp:group {"className":"wns-meta","layout":{"type":"flex","flexWrap":"wrap"},"style":{"spacing":{"blockGap":"6px"}}} -->
+<div class="wp-block-group wns-meta"><!-- wp:post-terms {"term":"category"} /-->
+
+<!-- wp:paragraph -->
+<p>·</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-date {"format":"d/m/Y"} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+<!-- wp:query-pagination-previous {"label":"Trước"} /-->
+
+<!-- wp:query-pagination-numbers /-->
+
+<!-- wp:query-pagination-next {"label":"Sau"} /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Chưa có bài viết nào.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"aside","className":"wns-col-side","layout":{"type":"default"}} -->
+<aside class="wp-block-group wns-col-side"><!-- wp:wriai-news/slot {"name":"ad"} /-->
+
+<!-- wp:wriai-news/slot {"name":"mostread"} /-->
+
+<!-- wp:pattern {"slug":"wriai-news/rates"} /--></aside>
+<!-- /wp:group --></div>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div","area":"footer"} /-->
